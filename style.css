@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+}
+
+.item {
+    border-radius: 8px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: rgb(220, 220, 220);
+}
+
+
+.container {
+    display: grid;
+    grid-template-columns: 200px 1fr 1fr 1fr;
+    grid-template-rows: 100px 400px 1fr 1fr 100px;
+    gap: 10px;
+    min-height: 100vh;
+
+    grid-template-areas:
+        'navbar navbar navbar navbar'
+        'aside hero hero hero'
+        'aside main main main'
+        'aside main main main'
+        'footer footer footer footer';
+
+}
+
+.item-1 {
+    grid-area: navbar;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+
+}
+
+img {
+    width: 200px;
+    height: 100px;
+}
+
+.item-2 {
+    grid-area: aside;
+}
+
+.item-3 {
+    grid-area: main;
+}
+
+.item-4 {
+    grid-area: hero;
+    display: flex;
+    flex-direction: column;
+    padding: 50px 0 0 50px;
+    align-items: start;
+    justify-content: start;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLzS3a9E4lhXpkfwWcseKjs4oMKgWaIh8xOA&s);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.item-5 {
+    grid-area: footer;
+}
+
+.item-1 img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.btns {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btns button {
+    padding: 10px;
+    border: none;
+    background-color: orange;
+    color: white;
+    border-radius: 10px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.item-4 h2 .item-4 p {
+    color: white;
+}
+
+.item-4 button {
+    padding: 10px;
+    color: white;
+    background-color: burlywood;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+}
+
+.item-4 button:hover {
+    background-color: bisque;
+    cursor: pointer;
+}
+
+.item-2 {
+    grid-area: aside;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: start;
+    padding: 40px;
+}
+
+.category {
+    border: 1px solid black;
+    color: blue;
+    padding: 10px;
+    border-radius: 25px;
+    width: 100px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.category:hover {
+    background-color: rgb(0, 110, 255);
+    color: white;
+
+
+}
+
+.item-3 {
+    grid-area: main;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    align-items: center;
+    justify-items: center;
+}
+
+.product {
+    max-width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.product img {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+
+}
+
+.product button {
+    border: none;
+    background-color: violet;
+    color: white;
+    margin: 10px;
+    border-radius: 50px;
+    padding: 10px;
+
+}
+
+.product button:hover {
+    background-color: blueviolet;
+}
+
+.product p:nth-child(4) {
+    font-size: 16px;
+    color: gray;
+    padding: 0 10px 0 10px;
+
+}
+
+.product h2 {
+    font-size: 20px;
+    padding: 0 10px 0 10px;
+}
+
+.product p:nth-child(3) {
+    font-size: 18px;
+    color: green;
+    padding: 0 10px 0 10px;
+}
+
+@media screen and (max-width:950px) {
+    .item-3 {
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .item-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .btns {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .item-2 {
+        padding: 40px 0 0 0;
+        align-items: center;
+        justify-content: start;
+    }
+}
+
+@media screen and (max-width:500px) {
+    .category span {
+        display: none;
+    }
+
+    .category {
+        width: fit-content
+    }
+
+    .container {
+        grid-template-columns: 120px 1fr 1fr 1fr;
+    }
+
+    .item-2 {
+        padding: 40px 0 0 0;
+        align-items: center;
+        justify-content: start;
+    }
+}
+.item-5{
+    display: flex;
+    justify-content: left;
+    color: blue;
+    align-items: start;
+}
